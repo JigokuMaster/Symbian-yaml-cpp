@@ -1,0 +1,36 @@
+PRJ_PLATFORMS
+GCCE
+
+PRJ_EXPORTS
+
+include/yaml-cpp/aliasmanager.h yaml-cpp-0.3/yaml-cpp/aliasmanager.h
+include/yaml-cpp/anchor.h yaml-cpp-0.3/yaml-cpp/anchor.h
+include/yaml-cpp/binary.h yaml-cpp-0.3/yaml-cpp/binary.h
+include/yaml-cpp/conversion.h yaml-cpp-0.3/yaml-cpp/conversion.h
+include/yaml-cpp/dll.h yaml-cpp-0.3/yaml-cpp/dll.h
+include/yaml-cpp/emitfromevents.h yaml-cpp-0.3/yaml-cpp/emitfromevents.h
+include/yaml-cpp/emitter.h yaml-cpp-0.3/yaml-cpp/emitter.h
+include/yaml-cpp/emittermanip.h yaml-cpp-0.3/yaml-cpp/emittermanip.h
+include/yaml-cpp/eventhandler.h yaml-cpp-0.3/yaml-cpp/eventhandler.h
+include/yaml-cpp/exceptions.h yaml-cpp-0.3/yaml-cpp/exceptions.h
+include/yaml-cpp/iterator.h yaml-cpp-0.3/yaml-cpp/iterator.h
+include/yaml-cpp/ltnode.h yaml-cpp-0.3/yaml-cpp/ltnode.h
+include/yaml-cpp/mark.h yaml-cpp-0.3/yaml-cpp/mark.h
+include/yaml-cpp/node.h yaml-cpp-0.3/yaml-cpp/node.h
+include/yaml-cpp/nodeimpl.h yaml-cpp-0.3/yaml-cpp/nodeimpl.h
+include/yaml-cpp/nodereadimpl.h yaml-cpp-0.3/yaml-cpp/nodereadimpl.h
+include/yaml-cpp/nodeutil.h yaml-cpp-0.3/yaml-cpp/nodeutil.h
+include/yaml-cpp/noncopyable.h yaml-cpp-0.3/yaml-cpp/noncopyable.h
+include/yaml-cpp/null.h yaml-cpp-0.3/yaml-cpp/null.h
+include/yaml-cpp/ostream.h yaml-cpp-0.3/yaml-cpp/ostream.h
+include/yaml-cpp/parser.h yaml-cpp-0.3/yaml-cpp/parser.h
+include/yaml-cpp/stlemitter.h yaml-cpp-0.3/yaml-cpp/stlemitter.h
+include/yaml-cpp/stlnode.h yaml-cpp-0.3/yaml-cpp/stlnode.h
+include/yaml-cpp/traits.h yaml-cpp-0.3/yaml-cpp/traits.h
+include/yaml-cpp/yaml.h yaml-cpp-0.3/yaml-cpp/yaml.h
+
+PRJ_MMPFILES
+yaml-cpp.mmp
+
+
+// end of file

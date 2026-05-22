@@ -1,0 +1,42 @@
+
+
+TARGET yaml-cpp-0.3.lib
+TARGETTYPE lib
+
+
+USERINCLUDE include src
+SYSTEMINCLUDE \epoc32\include \epoc32\include\stdapis
+SYSTEMINCLUDE \epoc32\include\stdapis\sys \epoc32\include\stdapis\stlport
+
+SOURCEPATH src
+SOURCE iterator.cpp
+SOURCE node.cpp
+SOURCE emitter.cpp
+SOURCE nodeownership.cpp
+SOURCE nodebuilder.cpp
+SOURCE directives.cpp
+SOURCE parser.cpp
+SOURCE emitfromevents.cpp
+SOURCE conversion.cpp
+SOURCE null.cpp
+SOURCE stream.cpp
+SOURCE emitterstate.cpp
+SOURCE exp.cpp
+SOURCE simplekey.cpp
+SOURCE tag.cpp
+SOURCE aliasmanager.cpp
+SOURCE emitterutils.cpp
+SOURCE scantoken.cpp
+SOURCE scanner.cpp
+SOURCE binary.cpp
+SOURCE singledocparser.cpp
+SOURCE scanscalar.cpp
+SOURCE ostream.cpp
+SOURCE regex.cpp
+SOURCE scantag.cpp
+
+//SOURCEPATH ../src/
+//SOURCE graphbuilderadapter.cpp
+//SOURCE graphbuilder.cpp
+
+// end of file
